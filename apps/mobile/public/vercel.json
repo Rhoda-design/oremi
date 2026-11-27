@@ -1,9 +1,9 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/methods/:id", "destination": "/methods/[id].html" },
-    { "source": "/methods/:id/myths", "destination": "/methods/[id]/myths.html" },
-    { "source": "/methods/:id/timeline", "destination": "/methods/[id]/timeline.html" },
-    { "source": "/doctor/:thread", "destination": "/doctor/[thread].html" }
+    { "source": "/methods/:id/myths", "destination": "/methods/_id/myths.html" },
+    { "source": "/methods/:id/timeline", "destination": "/methods/_id/timeline.html" },
+    { "source": "/methods/:id", "destination": "/methods/_id.html" },
+    { "source": "/doctor/:thread", "destination": "/doctor/_thread.html" }
   ]
 }
