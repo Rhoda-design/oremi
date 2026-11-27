@@ -1,0 +1,19 @@
+# Main journey: age gate to a message to a doctor. UNVERIFIED: not run yet (needs Maestro and a simulator).
+appId: com.oremi.app
+---
+- launchApp
+- tapOn: "Get started"
+- tapOn: "Continue"
+- tapOn: "I understand"
+- tapOn: "Yes, I am 18 or older"
+- tapOn: "I need emergency contraception"
+- assertVisible: "What it is not"
+- tapOn: "Ask a doctor"
+- inputText: "0800 000 0001"
+- tapOn: "Send code"
+- inputText: "000000"
+- tapOn: "Verify"
+- tapOn: "Not now"
+- inputText: "Sample question from Test User"
+- tapOn: "Send"
+- assertVisible: "Sample question from Test User"

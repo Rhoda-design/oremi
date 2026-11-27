@@ -1,0 +1,30 @@
+{
+  "status": "SAMPLE. Wording marked TODO-CLINICAL needs Dr George.",
+  "steps": [
+    {
+      "id": "what",
+      "title": "What it is",
+      "body": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+    },
+    {
+      "id": "isnt",
+      "title": "What it is not",
+      "body": "It does not end an existing pregnancy and it does not protect against infections."
+    },
+    {
+      "id": "timing",
+      "title": "How soon matters",
+      "body": "TODO-CLINICAL: timing windows."
+    },
+    {
+      "id": "where",
+      "title": "Where to get it",
+      "body": "TODO-CLINICAL: places and options."
+    },
+    {
+      "id": "doctor",
+      "title": "When to see a doctor",
+      "body": "TODO-CLINICAL: reasons to see a doctor."
+    }
+  ]
+}

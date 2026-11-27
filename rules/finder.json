@@ -1,0 +1,9 @@
+{
+  "status": "SAMPLE for engine testing only. TODO-CLINICAL: Dr George supplies and signs off every rule.",
+  "rules": [
+    { "id": "R-SAMPLE-1", "method": "pill", "question": "bloodClots", "when": "yes", "result": "notFit", "reason": "Sample reason. TODO-CLINICAL.", "source": "TODO-CLINICAL" },
+    { "id": "R-SAMPLE-2", "method": "pill", "question": "highBloodPressure", "when": "yes", "result": "discuss", "reason": "Sample reason. TODO-CLINICAL.", "source": "TODO-CLINICAL" },
+    { "id": "R-SAMPLE-3", "method": "injectable", "question": "highBloodPressure", "when": "yes", "result": "discuss", "reason": "Sample reason. TODO-CLINICAL.", "source": "TODO-CLINICAL" },
+    { "id": "R-SAMPLE-4", "method": "iud-hormonal", "question": "fibroids", "when": "yes", "result": "discuss", "reason": "Sample reason. TODO-CLINICAL.", "source": "TODO-CLINICAL" }
+  ]
+}

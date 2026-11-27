@@ -1,0 +1,8 @@
+{
+  "name": "oremi",
+  "private": true,
+  "scripts": {
+    "verify": "npm --prefix apps/mobile run verify && npm run rls:test",
+    "rls:test": "./scripts/rls-test.sh"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "status": "SAMPLE. All clinical text is a placeholder.",
+  "methods": [
+    {
+      "id": "pill",
+      "name": "The pill",
+      "tier": 2,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "injectable",
+      "name": "The injection",
+      "tier": 2,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "implant",
+      "name": "The implant",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "iud-copper",
+      "name": "Copper IUD",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "iud-hormonal",
+      "name": "Hormonal IUD",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "condom-male",
+      "name": "Male condom",
+      "tier": 1,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "condom-female",
+      "name": "Female condom",
+      "tier": 1,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "ec",
+      "name": "Emergency contraception",
+      "tier": 1,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "fertility-awareness",
+      "name": "Fertility awareness",
+      "tier": 1,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "lam",
+      "name": "Breastfeeding method (LAM)",
+      "tier": 1,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "sterilisation-female",
+      "name": "Female sterilisation",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "sterilisation-male",
+      "name": "Male sterilisation",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    }
+  ]
+}

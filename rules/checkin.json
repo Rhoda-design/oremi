@@ -1,0 +1,4 @@
+{
+  "status": "SAMPLE for engine testing only. TODO-CLINICAL: Dr George defines which answers count as normal, worth watching, or see a doctor.",
+  "watchSeverities": ["severe"]
+}

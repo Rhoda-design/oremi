@@ -1,0 +1,81 @@
+{
+  "name": "@oremi/mobile",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@expo/metro-runtime": "~58.0.17",
+    "@supabase/supabase-js": "^2.119.2",
+    "expo": "~58.1.0",
+    "expo-constants": "~58.0.16",
+    "expo-linking": "~58.0.17",
+    "expo-local-authentication": "~58.0.3",
+    "expo-router": "~58.0.33",
+    "expo-secure-store": "~58.0.3",
+    "expo-sqlite": "~58.0.18",
+    "expo-status-bar": "~58.0.5",
+    "expo-system-ui": "~58.0.7",
+    "react": "19.3.0",
+    "react-dom": "^19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.30.1",
+    "react-native-web": "^0.21.4"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "^58.0.4",
+    "jest": "^29.7.0",
+    "jest-expo": "~58.0.16",
+    "prettier": "^3.10.1",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo start --ios",
+    "android": "expo start --android",
+    "web": "expo start --web",
+    "lint": "eslint src && cd ../../packages/shared && ../../apps/mobile/node_modules/.bin/eslint src",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx}\" \"../../packages/shared/**/*.ts\" \"scripts/*.mjs\"",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --coverage",
+    "test:rules": "jest --coverage",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "links:check": "node scripts/links-check.mjs",
+    "verify": "npm run lint && npm run format:check && npm run typecheck && npm run test && npm run i18n:check && npm run links:check",
+    "build:web": "expo export --platform web && node scripts/seo.mjs",
+    "seo:check": "node scripts/seo-check.mjs"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13 <23 || >=24.3 <25"
+  },
+  "jest": {
+    "preset": "<rootDir>/apps/mobile/node_modules/jest-expo",
+    "rootDir": "../..",
+    "roots": [
+      "<rootDir>/apps/mobile/src",
+      "<rootDir>/packages/shared"
+    ],
+    "modulePaths": [
+      "<rootDir>/apps/mobile/node_modules"
+    ],
+    "moduleNameMapper": {
+      "^@/(.*)$": "<rootDir>/apps/mobile/src/$1",
+      "^@oremi/shared$": "<rootDir>/packages/shared/src/index.ts"
+    },
+    "collectCoverageFrom": [
+      "packages/shared/src/rules.ts"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 100,
+        "functions": 100,
+        "lines": 100,
+        "statements": 100
+      }
+    },
+    "coverageProvider": "v8"
+  }
+}

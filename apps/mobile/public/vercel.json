@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/methods/:id", "destination": "/methods/[id].html" },
+    { "source": "/methods/:id/myths", "destination": "/methods/[id]/myths.html" },
+    { "source": "/methods/:id/timeline", "destination": "/methods/[id]/timeline.html" },
+    { "source": "/doctor/:thread", "destination": "/doctor/[thread].html" }
+  ]
+}

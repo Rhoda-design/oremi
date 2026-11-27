@@ -1,0 +1,20 @@
+name: verify
+on: [pull_request, push]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+        working-directory: apps/mobile
+      - run: npm run verify
+        working-directory: apps/mobile
+      - run: sudo apt-get update && sudo apt-get install -y postgresql
+      - run: npm run rls:test
+      - run: npm audit --audit-level=high
+        working-directory: apps/mobile
+      - uses: gitleaks/gitleaks-action@v2
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }

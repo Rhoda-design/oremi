@@ -1,0 +1,8 @@
+{
+  "status": "PLACEHOLDER. Dr George 9-17 weekdays and 12-18 weekends (West Africa Time). Dr Kate's shifts not supplied.",
+  "timezone": "Africa/Lagos",
+  "utcOffsetHours": 1,
+  "weekday": { "start": 9, "end": 17 },
+  "weekend": { "start": 12, "end": 18 },
+  "replyWithinHours": 24
+}

@@ -1,0 +1,8 @@
+{
+  "status": "SAMPLE for engine testing only. TODO-CLINICAL: Dr George owns the real table, including Pidgin phrases.",
+  "flags": [
+    { "id": "RF-SAMPLE-1", "severity": "urgent", "keywords": ["chest pain", "chest dey pain", "cannot breathe"], "symptoms": ["chestPain"], "source": "TODO-CLINICAL" },
+    { "id": "RF-SAMPLE-2", "severity": "urgent", "keywords": ["severe headache"], "symptoms": ["severeHeadache"], "source": "TODO-CLINICAL" },
+    { "id": "RF-SAMPLE-3", "severity": "soon", "keywords": ["heavy bleeding"], "symptoms": ["heavyBleeding"], "source": "TODO-CLINICAL" }
+  ]
+}
