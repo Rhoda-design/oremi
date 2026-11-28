@@ -30,6 +30,7 @@ export interface ChatMessage {
 export interface SessionState {
   ageOk: boolean;
   signedIn: boolean;
+  name: string;
   phone: string;
   email: string;
   intent: Intent | null;
@@ -49,6 +50,7 @@ export interface SessionState {
 export const initialState: SessionState = {
   ageOk: false,
   signedIn: false,
+  name: '',
   phone: '',
   email: '',
   intent: null,

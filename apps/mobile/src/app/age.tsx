@@ -9,7 +9,7 @@ export default function Age() {
   const { actions } = useSession();
   const yes = () => {
     actions.patch({ ageOk: true });
-    router.push('/intent');
+    router.push('/name');
   };
   return (
     <Screen

@@ -1,19 +1,50 @@
 import { router } from 'expo-router';
+import { useState } from 'react';
+import { StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/text';
 import { Button } from '@/components/button';
+import { ProgressDots } from '@/components/progress-dots';
 import { Screen } from '@/components/screen';
+import type { Key } from '@/i18n';
 import { t } from '@/i18n';
+import { spacing } from '@/theme/tokens';
+
+const SLIDES: { title: Key; body: Key }[] = [
+  { title: 'promise.title', body: 'promise.body' },
+  { title: 'promise.s2.title', body: 'promise.s2.body' },
+  { title: 'promise.s3.title', body: 'promise.s3.body' },
+];
 
 export default function PromiseScreen() {
+  const [step, setStep] = useState(0);
+  const last = step === SLIDES.length - 1;
+  const slide = SLIDES[step];
   return (
     <Screen
       pageTitle={t('promise.title')}
       quickExit
       back
-      footer={<Button label={t('promise.cta')} onPress={() => router.push('/age')} />}
+      footer={
+        <>
+          <ProgressDots total={SLIDES.length} current={step} />
+          <Button
+            label={last ? t('promise.cta') : t('promise.next')}
+            onPress={() => (last ? router.push('/age') : setStep(step + 1))}
+          />
+          {last ? null : (
+            <Button variant="text" label={t('promise.skip')} onPress={() => router.push('/age')} />
+          )}
+        </>
+      }
     >
-      <AppText variant="title">{t('promise.title')}</AppText>
-      <AppText muted>{t('promise.body')}</AppText>
+      <View style={styles.slide}>
+        <AppText variant="title">{t(slide.title)}</AppText>
+        <AppText muted>{t(slide.body)}</AppText>
+      </View>
     </Screen>
   );
 }
+
+const styles = StyleSheet.create({
+  slide: { minHeight: 280, justifyContent: 'center', gap: spacing.md },
+});

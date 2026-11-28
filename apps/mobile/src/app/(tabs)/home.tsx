@@ -13,7 +13,9 @@ export default function Home() {
   const gate = useGate();
   return (
     <Screen pageTitle={t('tabs.home')} back={false} quickExit>
-      <AppText variant="title">{t('home.title')}</AppText>
+      <AppText variant="title">
+        {state.name ? t('home.greeting', { name: state.name }) : t('home.title')}
+      </AppText>
       <AppText muted>{t('home.sub')}</AppText>
       {INTENTS.map((i) => (
         <Card

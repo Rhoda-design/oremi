@@ -29,6 +29,9 @@ export default function IntentScreen() {
           }}
         >
           <AppText variant="heading">{t(i.label)}</AppText>
+          <AppText variant="small" muted>
+            {t(i.sub)}
+          </AppText>
         </Card>
       ))}
     </Screen>
