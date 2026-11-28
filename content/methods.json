@@ -288,6 +288,78 @@
         "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
       },
       "sample": true
+    },
+    {
+      "id": "withdrawal",
+      "name": "Withdrawal (pull-out)",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "abstinence",
+      "name": "Abstinence",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
+    },
+    {
+      "id": "cervical-cap",
+      "name": "Cervical cap",
+      "tier": 3,
+      "summary": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "effectiveness": "TODO-CLINICAL: sourced, method-specific figure.",
+      "howToGet": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sideEffects": [
+        "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      ],
+      "suits": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "myths": [
+        {
+          "myth": "Sample myth.",
+          "fact": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+        }
+      ],
+      "timeline": {
+        "m1": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m3": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+        "m6": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording."
+      },
+      "sample": true
     }
   ]
 }

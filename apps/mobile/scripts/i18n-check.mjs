@@ -22,7 +22,7 @@ for (const f of walk('src').filter((p) => /\.tsx?$/.test(p) && !p.includes('src/
 const missing = [...used].filter(
   (k) =>
     !defined.has(k) &&
-    /^(common|tabs|offline|error|empty|notBuilt|comingSoon|splash|language|promise|age|under18|intent|home|learn|tier|method|search|saved|compare|ec|decide|q|priorities|priority|results|why|save|summary|notfit|ask|oremi|source|doctor|care|checkin|symptoms|symptom|severity|outcome|redflag|reminders|auth|profile|privacy|discretion|delete|help|terms)\./.test(
+    /^(common|tabs|offline|error|empty|notBuilt|comingSoon|splash|promise|age|under18|intent|home|learn|tier|method|search|saved|compare|ec|decide|q|priorities|priority|results|why|save|summary|notfit|ask|oremi|source|doctor|care|checkin|symptoms|symptom|severity|outcome|redflag|reminders|auth|profile|privacy|discretion|delete|help|terms|goal|slide|signup|signin|contact|hub|methods|cal|faq|comm|editp)\./.test(
       k,
     ),
 );

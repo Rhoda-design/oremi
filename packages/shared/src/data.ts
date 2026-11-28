@@ -1,4 +1,5 @@
 import methodsJson from "../../../content/methods.json";
+import faqJson from "../../../content/faq.json";
 import ecGuideJson from "../../../content/ec-guide.json";
 import doctorHoursJson from "../../../content/doctor-hours.json";
 import finderJson from "../../../rules/finder.json";
@@ -11,6 +12,12 @@ export const ecGuide = ecGuideJson.steps as {
   id: string;
   title: string;
   body: string;
+}[];
+export const faq = faqJson.items as {
+  id: string;
+  q: string;
+  a: string;
+  sample: boolean;
 }[];
 export const doctorHours = doctorHoursJson as unknown as DoctorHours;
 export const finderRules = finderJson.rules as FinderRule[];

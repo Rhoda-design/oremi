@@ -1,7 +1,8 @@
 import type { Dispatch, SetStateAction } from 'react';
 import type { Answer, Answers } from '@oremi/shared';
+import { initialCycle, initialPosts, makeExtraActions, type CycleState, type Post } from './extra';
 
-export type Intent = 'choose' | 'ec' | 'problem';
+export type Intent = 'choose' | 'cycle' | 'community' | 'ec' | 'problem';
 
 export interface Message {
   id: string;
@@ -45,6 +46,9 @@ export interface SessionState {
   discretion: { appLock: boolean; neutralIcon: boolean; hidePreviews: boolean };
   waitlist: boolean;
   devOffline: boolean;
+  cycle: CycleState;
+  posts: Post[];
+  joined: boolean;
 }
 
 export const initialState: SessionState = {
@@ -79,6 +83,9 @@ export const initialState: SessionState = {
   discretion: { appLock: false, neutralIcon: false, hidePreviews: true },
   waitlist: false,
   devOffline: false,
+  cycle: initialCycle,
+  posts: initialPosts,
+  joined: false,
 };
 
 type Set = Dispatch<SetStateAction<SessionState>>;
@@ -89,6 +96,7 @@ const uid = () => Math.random().toString(36).slice(2, 10);
 export function makeActions(set: Set) {
   const patch = (p: Partial<SessionState>) => set((s) => ({ ...s, ...p }));
   return {
+    ...makeExtraActions(set),
     patch,
     setAnswer: (q: string, a: Answer) => set((s) => ({ ...s, answers: { ...s.answers, [q]: a } })),
     toggleSaved: (id: string) => set((s) => ({ ...s, saved: toggle(s.saved, id) })),

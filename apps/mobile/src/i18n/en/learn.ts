@@ -10,7 +10,6 @@ export const learn = {
   'tier.3': 'A trained provider gives you this method. We help you get ready.',
   'method.effectiveness': 'How well it works',
   'method.sideEffects': 'Side effects',
-  'method.suits': 'Who it may suit',
   'method.myths': 'Myths and facts',
   'method.timeline': 'What to expect in month 1, 3 and 6',
   'method.save': 'Save this method',

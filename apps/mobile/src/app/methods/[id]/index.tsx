@@ -2,7 +2,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { getMethod, type Method } from '@oremi/shared';
 import { AppText } from '@/components/text';
 import { Button } from '@/components/button';
-import { Card } from '@/components/card';
+import { Accordion } from '@/components/accordion';
 import { FeedbackPrompt } from '@/components/feedback-prompt';
 import { ListItem } from '@/components/list-item';
 import { Screen } from '@/components/screen';
@@ -11,15 +11,6 @@ import { useGate } from '@/hooks/use-gate';
 import { TIER_KEY } from '@/data/tiers';
 import { t } from '@/i18n';
 import { useSession } from '@/state/session';
-
-function Section({ title, body }: { title: string; body: string }) {
-  return (
-    <Card>
-      <AppText variant="label">{title}</AppText>
-      <AppText muted>{body}</AppText>
-    </Card>
-  );
-}
 
 function Actions({ method }: { method: Method }) {
   const { state, actions } = useSession();
@@ -58,10 +49,22 @@ export default function MethodDetail() {
     <Screen title={method.name}>
       <SampleBadge />
       <AppText>{method.summary}</AppText>
-      <Section title={t(TIER_KEY[method.tier])} body={method.howToGet} />
-      <Section title={t('method.effectiveness')} body={method.effectiveness} />
-      <Section title={t('method.sideEffects')} body={method.sideEffects.join(' ')} />
-      <Section title={t('method.suits')} body={method.suits} />
+      <Accordion title={t('method.how.fixed')} startOpen>
+        <AppText muted>{method.howToGet}</AppText>
+        <AppText variant="small">{t(TIER_KEY[method.tier])}</AppText>
+      </Accordion>
+      <Accordion title={t('method.how.works')}>
+        <AppText muted>{method.effectiveness}</AppText>
+      </Accordion>
+      <Accordion title={t('method.people')}>
+        <AppText muted>{t('method.placeholder')}</AppText>
+      </Accordion>
+      <Accordion title={t('method.not')}>
+        <AppText muted>{method.suits}</AppText>
+      </Accordion>
+      <Accordion title={t('method.side')}>
+        <AppText muted>{method.sideEffects.join(' ')}</AppText>
+      </Accordion>
       <ListItem title={t('method.myths')} onPress={() => router.push(`/methods/${id}/myths`)} />
       <ListItem
         title={t('method.timeline')}

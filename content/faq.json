@@ -1,0 +1,53 @@
+{
+  "status": "SAMPLE. Answers are placeholders except the plain definition of family planning.",
+  "items": [
+    {
+      "id": "fp",
+      "q": "What is family planning?",
+      "a": "Family planning is having the number of children you want, when you want them.",
+      "sample": false
+    },
+    {
+      "id": "conceive",
+      "q": "How long does it take to conceive after removing my birth control?",
+      "a": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sample": true
+    },
+    {
+      "id": "cancer",
+      "q": "I hear birth control pills are cancerous. How true is this?",
+      "a": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sample": true
+    },
+    {
+      "id": "iucd-out",
+      "q": "I worry that my IUCD will fall out. Is that possible?",
+      "a": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sample": true
+    },
+    {
+      "id": "condom-break",
+      "q": "What should I do if a condom breaks or tears inside me?",
+      "a": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sample": true
+    },
+    {
+      "id": "implant-preg",
+      "q": "Can I get pregnant while on an implant?",
+      "a": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sample": true
+    },
+    {
+      "id": "heavy",
+      "q": "My period got really heavy after I started using an IUCD. What should I do?",
+      "a": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sample": true
+    },
+    {
+      "id": "ec-worked",
+      "q": "How will I know that emergency pills have worked after taking it?",
+      "a": "Sample text. TODO-CLINICAL: Dr George supplies the approved wording.",
+      "sample": true
+    }
+  ]
+}

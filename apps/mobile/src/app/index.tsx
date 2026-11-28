@@ -14,7 +14,7 @@ export default function Splash() {
     <Screen
       fixed
       back={false}
-      footer={<Button label={t('splash.start')} onPress={() => router.push('/language')} />}
+      footer={<Button label={t('splash.start')} onPress={() => router.push('/promise')} />}
     >
       <View style={styles.center}>
         <AppText variant="title">{t('splash.title')}</AppText>

@@ -3,6 +3,7 @@ import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from 're
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors, sizes, spacing } from '@/theme/tokens';
 import { PageHead } from '@/seo/page-head';
+import { AiButton } from './ai-button';
 import { OfflineBanner } from './offline-banner';
 import { TopBar } from './top-bar';
 
@@ -16,6 +17,7 @@ interface Props {
   quickExit?: boolean;
   inverse?: boolean;
   fixed?: boolean;
+  fab?: boolean;
 }
 
 export function Screen(p: Props) {
@@ -42,6 +44,7 @@ export function Screen(p: Props) {
         {p.fixed ? body : <ScrollView keyboardShouldPersistTaps="handled">{body}</ScrollView>}
         {p.footer ? <View style={styles.footer}>{p.footer}</View> : null}
       </KeyboardAvoidingView>
+      {p.fab ? <AiButton /> : null}
     </SafeAreaView>
   );
 }

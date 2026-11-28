@@ -5,5 +5,15 @@ import { decide } from './en/decide';
 import { ask } from './en/ask';
 import { care } from './en/care';
 import { account } from './en/account';
+import { more } from './en/more';
 
-export const en = { ...common, ...onboarding, ...learn, ...decide, ...ask, ...care, ...account };
+export const en = {
+  ...common,
+  ...onboarding,
+  ...learn,
+  ...decide,
+  ...ask,
+  ...care,
+  ...account,
+  ...more,
+};

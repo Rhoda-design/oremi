@@ -10,8 +10,7 @@ function Dot({ focused }: { focused: boolean }) {
 const TABS = [
   { name: 'home', label: 'tabs.home' },
   { name: 'learn', label: 'tabs.learn' },
-  { name: 'ask', label: 'tabs.ask' },
-  { name: 'care', label: 'tabs.care' },
+  { name: 'community', label: 'tabs.community' },
   { name: 'profile', label: 'tabs.profile' },
 ] as const;
 
@@ -33,6 +32,8 @@ export default function TabsLayout() {
           options={{ title: t(tab.label), tabBarIcon: ({ focused }) => <Dot focused={focused} /> }}
         />
       ))}
+      <Tabs.Screen name="ask" options={{ href: null }} />
+      <Tabs.Screen name="care" options={{ href: null }} />
     </Tabs>
   );
 }
